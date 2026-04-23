@@ -58,7 +58,7 @@ def register():
 @app.route('/login', methods=['GET', 'POST'])
 def login():
     if request.method == 'POST':
-        login = request.form.get('login')
+        login = request.form.get('logingit checkout -b feature/auth-system')
         password = request.form.get('password')
 
         for company in companies:
